@@ -6,8 +6,8 @@
 ![Focus](https://img.shields.io/badge/Focus-Cybersecurity%20%26%20Local%20AI-0f172a?style=flat-square)
 ![Research](https://img.shields.io/badge/Research-Chile%20Law%2021.719-1e3a5f?style=flat-square)
 ![Academic](https://img.shields.io/badge/GPA-6.6%2F7.0%20Highest%20Distinction-065f46?style=flat-square)
-[![ORCID](https://img.shields.io/badge/ORCID-0009--0004--2814--7298-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0009-0004-2814-7298)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-rolando--pulgar--flores-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rolando-pulgar-flores)
+[![ORCID](https://img.shields.io/static/v1?label=ORCID&message=0009-0004-2814-7298&color=4d7c0f&style=flat-square)](https://orcid.org/0009-0004-2814-7298)
+[![LinkedIn](https://img.shields.io/static/v1?label=LinkedIn&message=rolando-pulgar-flores&color=0A66C2&style=flat-square)](https://www.linkedin.com/in/rolando-pulgar-flores)
 
 I am currently pursuing an undergraduate degree in **Cybersecurity Engineering** at **Instituto Profesional San Sebastián (IPSS)** in Santiago, Chile, where I previously earned my **Technical Degree in Cybersecurity** (July 2026), graduating with **Highest Distinction (GPA 6.6 / 7.0)**.
 
